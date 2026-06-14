@@ -1,0 +1,25 @@
+# Point Cloud Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core scientific computing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Machine learning and clustering
+scikit-learn>=1.2.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# 3D point cloud processing
+open3d>=0.17.0
+
+# Image processing (dependency for Open3D)
+Pillow>=9.0.0
+
+# Jupyter notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Additional utilities
+pandas>=2.0.0
