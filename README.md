@@ -35,8 +35,8 @@ PCA + Normal Vector menunjukkan performa terbaik dengan precision tinggi (96.5%)
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/staircase-point-cloud-segmentation.git
-cd staircase-point-cloud-segmentation
+git clone https://github.com/ainullm/segmentation-project.git
+cd segmentation-project
 ```
 
 ### 2. Install Dependencies
